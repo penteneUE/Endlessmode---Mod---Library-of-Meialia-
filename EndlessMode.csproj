@@ -1,0 +1,122 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>EndlessMode</AssemblyName>
+    <RootNamespace>EndlessMode</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+
+  <!-- 使用游戏自带的 BCL（基础类库） -->
+  <ItemGroup>
+    <Reference Include="mscorlib">
+      <HintPath>..\..\Library of Meialia_Data\Managed\mscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\Library of Meialia_Data\Managed\System.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\Library of Meialia_Data\Managed\System.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>..\..\Library of Meialia_Data\Managed\netstandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Runtime">
+      <HintPath>..\..\Library of Meialia_Data\Managed\System.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- BepInEx -->
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>..\..\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx.Harmony">
+      <HintPath>..\..\BepInEx\core\BepInEx.Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>..\..\BepInEx\core\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 游戏 DLL -->
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>..\..\Library of Meialia_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\Library of Meialia_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\Library of Meialia_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\Library of Meialia_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\..\Library of Meialia_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Amlos.Control">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Amlos.Control.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Amlos.Core">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Amlos.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Amlos.Resources">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Amlos.Resources.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Amlos.Gameplay.Core">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Amlos.Gameplay.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Amlos.Gameplay.Impl">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Amlos.Gameplay.Impl.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Amlos.UI">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Amlos.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Minerva.Module">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Minerva-Module.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Minerva.Localizations">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Minerva.Localization.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Minerva.DataStorage">
+      <HintPath>..\..\Library of Meialia_Data\Managed\Minerva.DataStorage.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
